@@ -29,7 +29,7 @@ This model, known as reduced waveset approximation (REWA), was introduced in [1]
 We begin by applying the Fourier ansatz to the physical fields introduced in the previous post. 
 Additionally, we need to define a set of wavevectors to be included in our REWA model. As described above, this set should contain enough wavevectors as to include enough coupling between Fourier modes.
 For this, we must remind ourselves that, in an incompressible flow, two parallel wavevectors do not couple and, therefore, do not increase the number of coupling modes. 
-This can easily be understood when examining the Fourier version of the nonlinearity again
+This can easily be understood when examining the Fourier version of the nonlinearity again, that is
 
 $$
 -i\sum\limits_{\substack{\mathbf{q_1},\mathbf{q_2} \\ \mathbf{q_1}+\mathbf{q_2}=\mathbf{k}}} (\hat{\mathbf{u}}_\mathbf{q_1} \cdot \mathbf{k}) \hat{\mathbf{u}}_\mathbf{q_2} .
@@ -41,7 +41,7 @@ $$
 \hat{\mathbf{u}}_\mathbf{q_1} \cdot \mathbf{k} = 0,
 $$
 
-as to fulfill the incompressibility condition. The same goes for the pressure ter (see derivation in the last post). Therefore, we should avoid including parallel wavevectors in our restricted set of vectors, as they do not enhance its number of couplings.
+as to fulfill the incompressibility condition. The same goes for the pressure term (see derivation in the last post). Therefore, we should avoid including parallel wavevectors in our restricted set of vectors, as they do not enhance its number of couplings.
 
 There are many possibilities for such a set. Here, we will consider the following set of \\(2\times 19\\) wavevectors (assumed to be in units of \\(1/L\\), remember that the domain size was \\(2\pi L\\)), as previously presented in [1], where it is denoted as "big set".
 
@@ -155,7 +155,7 @@ As already hinted in part one, the forcing term of the Navier-Stokes equations h
 This force pours energy into the system and keeps the flow going. Energy will of course be removed from the system by dissipation due to viscous effects. Again, we will adapt the term from [1] which is given by
 
 $$
-\mathbf{f}_{\mathbf{k}}(t) = \frac{\varepsilon}{12} \sum\limits_{\mathbf{k}_0 \in K_{\rm in}} \delta_{\mathbf{k}_0,\mathbf{k}}  \frac{\mathbf{u}_\mathbf{k}(t)}{|\mathbf{u}_{\mathbf{k}_0}(t)|},
+\hat{\mathbf{f}}_{\mathbf{k}}(t) = \delta_{\mathbf{k}_0,\mathbf{k}} \frac{\varepsilon}{12} \frac{\hat{\mathbf{u}}_\mathbf{k}(t)}{\sum\limits_{\mathbf{k}_0 \in K_{\rm in}} |\hat{\mathbf{u}}_{\mathbf{k}_0}(t)|},
 $$
 
 where \\(K_{\rm in}\\) is a subset of \\(K_0\\) that includes these \\(2 \times 6\\) wavevectors
@@ -176,7 +176,7 @@ $$
 Note that by having \\(\mathbf{u}_\mathbf{k}\\)  appear linearly in the forcing, we have automatically satisfied the divergence-free forcing condition that we assumed during the derivation of the spectral equations of motion, as 
 
 $$
-\mathbf{k} \cdot \mathbf{f}_{\mathbf{k}} = 0,
+\mathbf{k} \cdot \hat{\mathbf{f}}_{\mathbf{k}} = 0,
 $$
 
 and hence in real space

@@ -132,10 +132,11 @@ $$
 &+i\frac{k_x^2-k_y^2-k_z^2}{|\mathbf{k}|^2}k_y U_{\mathbf{k},x,y} +i\frac{k_x^2-k_y^2-k_z^2}{|\mathbf{k}|^2}k_z U_{\mathbf{k},x,z} +2i\frac{k_xk_yk_z}{|\mathbf{k}|^2} U_{\mathbf{k},y,z}
 \end{align}
 $$
+    
 The same can be done for the \\(y\\) and \\(z\\) component of the momentum balance. These expressions can be written in a more compact form using the coupling strength tensor \\(M_{\mathbf{k},lmn}\\)
 
 $$
-M_{\mathbf{k},lmn} = \frac{1}{2}\left[k_{x_m} P^\perp_{ln}+k_{x_n} P^\perp_{lm} \right]\quad \text{with} \quad P_{lr} = \left(\delta_{lr} - \frac{k_{x_l}k_{x_r}}{|\mathbf{k}|^2}\right)
+M_{\mathbf{k},lmn} = \frac{1}{2}\left[k_{x_m} P^\perp_{ln}+k_{x_n} P^\perp_{lm} \right]\quad \text{with} \quad P_{lr} = \delta_{lr} - \frac{k_{x_l}k_{x_r}}{|\mathbf{k}|^2}
 $$
 
 where \\(P^\perp_{ln}\\) and \\(P^\perp_{ln}\\) are orthogonal projectors and \\(l,m,n = 1,2,3\\). This shortens the expression for the nonlinearities in the \\(x_l\\)-component of the Navier-Stokes equations
