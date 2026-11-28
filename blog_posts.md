@@ -8,6 +8,7 @@ title: Blog Posts
 [20-10-2024 Deriving a shell model of turbulence (Part 1)](/_posts/2024-10-20-shell-model-of-turbulence1)   
 [01-01-2025 Deriving a shell model of turbulence (Part 2)](/_posts/2025-01-01-shell-model-of-turbulence2)   
 [06-06-2025 Teaching machines to model the sky](/_posts/2025-06-06-teaching-machines-to-model-the-sky)
+[14-12-2025 Regional Diversity in the Swedish Labor market](/_posts/2025-12-14-regional-diversity-swedish-labor-market)
 
 
 <!--
